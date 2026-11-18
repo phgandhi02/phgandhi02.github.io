@@ -9,7 +9,7 @@ last_name: Gandhi
 contact_note: >
   The best way to reach out to me is by email.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  My personal website with a blog mostly focused on robotics.
+  My personal website with a blog mostly focused on robotics, ML, and robotic manipulation.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
@@ -137,7 +137,7 @@ bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 # -----------------------------------------------------------------------------
 
 blog_name: Prem's little blog
-blog_description: A blog about anything I'm interested in, mostly robotics with occassional, non-optimal detours.
+blog_description: A blog about interesting robotics topics
 permalink: /blog/:year/:title/
 lsi: false # produce an index for related posts
 
